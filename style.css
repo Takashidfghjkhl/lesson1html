@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+* { margin: 0;
+    padding: 0;
+}
+body {
+    background-color: black;
+    color: white;
+    font-family: "Roboto Condensed", sans-serif;
+}
+header {
+    position: sticky;
+    top: 0px;
+    height: fit-content;
+    background-color: #c11515;
+    box-sizing: content-box;
+}
+.sticky_nav {
+    display: flex;
+    justify-content: space-around;
+    font-weight: 600;
+    font-size: 18px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 0px;
+    padding-right: 0px;
+    color: white;
+    text-decoration: none;
+    transition: ease-in-out 0.3s;
+}
+.sticky_nav a {
+    color: white;
+    text-decoration: none;
+}
+footer {
+    height: 220px;
+    margin-top: 30px;
+    text-align: center;
+    background-image: url(background.png);
+}
+.footer_text {
+    margin-top: 20px;
+}
+.footer_headine {
+    padding-top: 60px;
+}
+.footer_button {
+    display: inline-block;
+    margin-top: 20px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 40px;
+    padding-right: 40px;
+    font-size: 20px;
+    color: #000;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    transition: all 3s;
+    z-index: 1;
+}
+.block {
+    width: 100%;
+    height: fit-content;
+    padding: 20px;
+    line-height: 24px;
+    box-sizing: border-box;
+    transition: ease-in-out 0.7s;
+}
+.main_content {
+    overflow-x: hidden;
+}
+.main_slogan {
+    width: 40%;
+    box-sizing: border-box;
+}
+.main_image-block {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main_info {
+    float: right;
+    text-align: justify;
+    width: 50%;
+}
+.main_about-game {
+    clear: right;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.main_image {
+    height: 500px;
+}
+.main_about-image {
+    width: 100%;
+}
+.about_hd {
+    margin-right: 3%;
+    transition: ease-in-out 0.5s;
+}
+.about_dlc {
+    margin-top: 2%;
+    transition: ease-in-out 1.5s;
+}
+.about {
+    width: 37%;
+    text-align: center;
+}
+.about_weapon {
+    text-align: left;
+    margin: 20px auto;
+    width: 45%;
+}
+.weapon span {
+    font-weight: bold;
+}
+.weapon_text {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: ease-in-out 0.4s;
+}
+.weapon_list {
+    margin-top: 10px;
+    position: relative;
+    transition: ease-in-out 0.4s;
+}
